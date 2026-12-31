@@ -1,0 +1,70 @@
+* {
+	padding: 4px 24px;
+}
+
+h1 {
+	text-align: center;
+	padding-bottom: 8px;
+	border-bottom: 2.5px solid yellowgreen;
+	border-radius: 16px;
+	margin-bottom: 32px;
+}
+
+form {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 16px;
+
+}
+
+label {
+	margin-right: 16px;
+}
+
+.input {
+	margin-right: 16px;
+	width: 220px;
+	height: 32px;
+	font-size: 14px;
+	border-radius: 16px;
+	border: 1px solid #000;
+}
+
+.submit {
+	padding: 16px 32px;
+	border-radius: 16px;
+	border: 1.5px solid #000;
+	cursor: pointer;
+	font-size: 16px;
+
+}
+
+.submit:hover {
+	background-color: yellowgreen;
+	color: #fff	;
+}
+
+.datas {
+	margin-top: 24px;
+	text-align: center;
+}
+
+.table {
+	ali
+	margin: 32px 16px;
+	padding: 16px;
+	border: 1px solid #000;
+	text-align: center;
+
+}
+
+.table th {
+	padding: 16px 32px;
+	border: 1px solid #000;
+}
+
+.table td {
+	border: 1px solid #000 !important;
+	padding: 16px 32px;
+}
